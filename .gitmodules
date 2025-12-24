@@ -4,3 +4,6 @@
 [submodule "modules/DDS_engine"]
 	path = modules/DDS_engine
 	url = git@github.com:ERZehr/DDS_engine.git
+[submodule "make/xilinx_npf_buildflow"]
+	path = make/xilinx_npf_buildflow
+	url = git@github.com:ERZehr/xilinx_npf_buildflow.git

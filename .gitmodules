@@ -1,0 +1,6 @@
+[submodule "modules/pulse_shaper"]
+	path = modules/pulse_shaper
+	url = git@github.com:ERZehr/pulse_shaper.git
+[submodule "modules/DDS_engine"]
+	path = modules/DDS_engine
+	url = git@github.com:ERZehr/DDS_engine.git

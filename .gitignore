@@ -1,0 +1,10 @@
+# ignore build files
+*.dcp
+*.mcs
+*.rpt
+*.txt
+*.bit
+*.bin
+*.log
+modules/
+make/xilinx_npf_buildflow

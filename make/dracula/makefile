@@ -1,7 +1,6 @@
-WINDOWS_PATH = //wsl.localhost/Ubuntu
-MAKEFILE_DIR := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
-PROJECT_ROOT := $(abspath $(MAKEFILE_DIR)/../..)
-TARGET_DIR := $(abspath $(PROJECT_ROOT)/make/DDS_engine)
+WINDOWS_PATH := //wsl.localhost/Ubuntu
+TARGET_DIR := $(shell pwd)
+PROJECT_ROOT := $(abspath $(TARGET_DIR)/../..)
 NPF_DIR := $(abspath $(TARGET_DIR)/../xilinx_npf_buildflow)
 BUILD_DIR := $(abspath $(TARGET_DIR)/spnr)
 LOG_DIR := $(abspath $(TARGET_DIR)/logs)

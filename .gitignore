@@ -6,5 +6,4 @@
 *.bit
 *.bin
 *.log
-modules/
 make/xilinx_npf_buildflow
